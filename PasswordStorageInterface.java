@@ -1,4 +1,3 @@
+import java.util.list;
 public interface PasswordStorageInterface {
-    void save(PasswordEntry entry);
-    PasswordEntry find(String username);
 }
