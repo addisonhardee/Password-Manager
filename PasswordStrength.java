@@ -1,3 +1,3 @@
-public class PasswordStrenght implements PasswordStrengthInterface {
-  
+public class PasswordStrength implements PasswordStrengthInterface {
+  int evaluateStrength(String password);
 }
