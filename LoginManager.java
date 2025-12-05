@@ -23,12 +23,12 @@ public class LoginManager implements LoginInterface {
                 }
             }
         } catch (IOException e) {
-            return false;
+            
         }
         String encryptedPassword = encryption.encrypt(password);
     
     try (PrintWriter out = new PrintWriter(new FileWriter(FILE_NAME, true))) {
-        out.println(username + "," + encrypted);
+        out.println(username + "," + encryptedPassword);
     } catch (IOException e) {
         return false;
     }
@@ -38,11 +38,11 @@ public class LoginManager implements LoginInterface {
   
  @Override
  public boolean login(String username, String password) {
-     try (Scanner scan = new Scanner(new Scanner(new File(FILE_NAME))) {
+     try (Scanner scan = new Scanner(new File(FILE_NAME))) {
        while (scan.hasNextLine()) {
          String line = scan.nextLine();
          String[] parts = line.split(",");
-         if (parts.length == 2 && parts[0].equals(username)) {
+         if (parts.length( == 2) && parts[0].equals(username)) {
            String storedEncrypted = parts[1];
            String decrypted = encryption.dencrypt(storedEncrypted);
                     return decrypted.equals(password);
@@ -51,7 +51,7 @@ public class LoginManager implements LoginInterface {
 
       } catch (IOException e) {
             return false;
-  }
+      }
 
         return false;
     }
