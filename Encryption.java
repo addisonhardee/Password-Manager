@@ -1,3 +1,8 @@
+/**
+ * @author Addison Hardee
+ * @version 12-05-2025
+ *
+ */
 public class Encryption implements EncryptionInterface {
 // XOR Encryption seemed like the best way to encrypt the passwords for this code. 
 // I was going to use a caesar cypher, but it did not seem secure enough. 
