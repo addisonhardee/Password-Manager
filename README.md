@@ -1,4 +1,4 @@
-# Team-Project-CS180
+# Addison-Hardee-Honors-Project-CS180
 Summary: The goal of this project was to create a password management system that allows users to login, create an account, access their saved passwords, add new passwords, remove passwords, generate new passwords, and check password strength. 
 
 Classes and Descriptions:
@@ -22,7 +22,9 @@ PasswordGenerator and Interface:
 PasswordGenerator holds the code used to create a password based on user input. Users can request the length of the password, upper case letters (which upon request will alternate with a lower case letter 50% of the time to make the password more secure), numbers, and a list of special characters. 
 
 PasswordManager and Interface:
+PasswordManager holds the methods to add and remove passwords from the file.
 
 PasswordStorage and Interface:
+
 
 
