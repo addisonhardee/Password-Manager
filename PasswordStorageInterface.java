@@ -1,3 +1,8 @@
+/**
+ * @author Addison Hardee
+ * @version 12-05-2025
+ *
+ */
 import java.util.List;
 public interface PasswordStorageInterface {
     void saveEntry(String owner, PasswordEntry entry);
