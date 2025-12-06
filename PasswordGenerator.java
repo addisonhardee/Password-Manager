@@ -1,3 +1,8 @@
+/**
+ * @author Addison Hardee
+ * @version 12-05-2025
+ *
+ */
 public class PasswordGenerator implements PasswordGeneratorInterface {
     private final String SPECIALS = "!@#$%^&*()-_=+[]{}:;,.<>/?";
 
