@@ -1,3 +1,8 @@
+/**
+ * @author Addison Hardee
+ * @version 12-05-2025
+ *
+ */
 import java.io.*;
 import java.util.ArrayList;
 import java.util.List;
