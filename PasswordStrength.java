@@ -1,3 +1,8 @@
+/**
+ * @author Addison Hardee
+ * @version 12-05-2025
+ *
+ */
 public class PasswordStrength implements PasswordStrengthInterface {
 
   public int evaluateStrength(String password) {
