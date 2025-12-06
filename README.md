@@ -1,6 +1,8 @@
 # Addison-Hardee-Honors-Project-CS180
 Summary: The goal of this project was to create a password management system that allows users to login, create an account, access their saved passwords, add new passwords, remove passwords, generate new passwords, and check password strength. 
 
+Compile and Run: To compile the code in terminal open the path to the file through cd path and then run javac *.java. Then to run the code use java Main to run the main method once it is completed
+
 Classes and Descriptions:
 
 Encryption and Interface:
@@ -25,6 +27,9 @@ PasswordManager and Interface:
 PasswordManager holds the methods to add and remove passwords from the file.
 
 PasswordStorage and Interface:
+PasswordStorage holds the methods for accessing information regarding the password for a website and is used to either store new entries or remove old ones upon request.
 
+PasswordStrength and Interface:
+Finally, PasswordStrength holds the code for checking security of an input passsword based on variety of characters and overall length.
 
 
