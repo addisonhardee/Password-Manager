@@ -1,3 +1,8 @@
+/**
+ * @author Addison Hardee
+ * @version 12-05-2025
+ *
+ */
 import javax.swing.*;
 import javax.swing.JFrame;
 import java.awt.*;
