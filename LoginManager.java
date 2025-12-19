@@ -7,7 +7,7 @@ import java.io.*;
 import java.util.*;
 
 public class LoginManager implements LoginInterface {
-  private static final String FILE_NAME = "Password-Generator/Users.txt";
+  private static final String FILE_NAME = "Users.txt";
   private Encryption encryption;
 
 
